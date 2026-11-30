@@ -92,7 +92,8 @@
 |------|----------|--------|
 | 4 Mar 2026 | Înscriere curs B125 - Toni Auto | ✅ |
 | 24 Apr 2026 | Plată factură Stables | ✅ |
-| 🔴 **27 Nov 2026** | 🏔️ **Balvanyos KJBUH5 (28-30 Nov, 392 EUR nerambursabil)** — nu mai merg (uveită agravată). Draft Gmail cu cerere de reprogramare + rapoarte medicale → **revizuiește (CNP + Quantiferon în PDF) și trimite**; șterge draftul vechi „pat dublu” | ⏳ |
+| 29 Nov 2026 | 🏔️ Balvanyos KJBUH5 — reprogramare din motive medicale **acceptată** (confirmare nouă nr. 296480017) | ✅ |
+| **Vin 5 – Dum 7 Feb 2027** | 🏔️ **Balvanyos Resort** — 1 x **Queen Deluxe** (pat dublu), Forest view, Peakture Hotel, 2 adulți, mic dejun + spa inclus; 391 EUR achitat; check-in de la 16:00, recepția Peakture. Conf. nr. 296480017 (ref. KJBUH5) | ⏳ |
 | ✅ programat | 🩺 **Pneumologie — Mie 3 Dec 2026** (trimitere Regina Maria 26.11) + **control oftalmologie — Joi 4 Dec 2026** | ⏳ |
 | - | Update CV pe LinkedIn | ⏳ |
 | 17 Aug 2026 | 🎾 Padel — discutat cu Petru Melniciuc | ✅ |
