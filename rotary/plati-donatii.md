@@ -115,7 +115,7 @@ Cost example for a 100 RON donation: Stripe EEA card **2.50 RON**, monthly Strip
 4. [ ] Website legal pages: identification (name, CIF, seat, email/phone), Terms & Conditions, refund policy (donations are non-refundable except by mistake; tickets per event), GDPR/privacy policy (Stripe as processor), cookies.
 5. [ ] Open the Stripe account (non-profit) with a club email address such as `plati@rotaryoperacluj.ro`, not a personal one. Turn on 2FA, add the treasurer, and add the RON payout IBAN.
 6. [ ] Create in Stripe: a donation Payment Link (variable amount), 3-4 monthly subscription tiers, customer portal, email receipts with club branding and CIF, and a thank-you redirect page on the site.
-7. [ ] Decide whether to apply for the nonprofit discount. Only apply if donations will stay above 80% of volume; otherwise keep a second Stripe account for the shop.
+7. [x] Nonprofit discount **applied 30 Nov 2026**: 1.2% + 1 RON EEA, 2.5% UK, 3.25% non-EEA, disputes 100 RON. Keep donations ≥80% of volume (tickets/merch count against it).
 8. [ ] Build the site pages: **/doneaza** (card + monthly + IBAN + 3.5%), **/sponsorizare** (contract template + D177 guide + RUB proof), **/shop** or **/evenimente** (Payment Links).
 9. [ ] Accounting flow: a monthly Stripe export (CSV) for the treasurer and CEDEXPERT-style accountant, **tagged donation vs. economic activity**, so the €15k / 10% ceiling can be tracked.
 10. [ ] Sponsorship contract template (Legea 32/1994): parties, CIF, purpose ("sprijinirea proiectului EDUCATIO…"), amount, payment IBAN, duration, visibility obligations, and a clause confirming the RUB status on the signing date. Have the accountant review it.

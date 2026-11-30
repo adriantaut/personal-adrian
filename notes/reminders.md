@@ -76,7 +76,7 @@
 | 22 Oct 2026 | 💳 **Stripe restricted API key** — obținut | ✅ |
 | 26 Oct 2026 | 💳 **Butoane donație pe site** — implementate | ✅ |
 | 5 Nov 2026 | 💳 **Mesaj comisioane Stripe vs iaBilet** (500 donații × 100 lei) — trimis pe WhatsApp; recomandare Stripe | ✅ |
-| 30 Nov 2026 | 💳 **Stripe — reducere ONG** (acct_1UKfg7QZeDLt2UqF) — 9 Nov escaladat; 11 Nov follow-up #2; **25 Nov: ofertă de la Thomas (beta): 1,2% + 1 RON EEA (toate brandurile), 2,5% UK, 3,25% non-EEA, dispută 100 RON → **25 Nov: trimis** extras RUB ANAF (filepickup) + confirmare ≥80% donații + opt-in.**. ⚠️ Biletele (ex. ToyJoy) intră în cei 20% non-donații → riscă pragul de 80% donații **30 Nov: ACCEPTAT** de Stripe (1,2% + 1 RON EEA) — de confirmat pe prima plată reală (taxă 100 lei = 2,20 lei) | ✅ |
+| 30 Nov 2026 | 💳 **Stripe — reducere ONG aplicată** (acct_1UKfg7QZeDLt2UqF): 1,2% + 1 RON EEA, 2,5% UK, 3,25% non-EEA, dispută 100 RON. ⚠️ Condiție: ≥80% donații — biletele (ex. ToyJoy) intră în cei 20% non-donații | ✅ |
 | 22 Oct 2026 | 📝 **Proiecte 2025-2026** — contactată **Lavinia Berinde** (text + poze + cifre per proiect) | ✅ |
 | 21 Oct 2026 | 🎂 **Automatizare zile de naștere** — primul email real a plecat (Paula Șeer). Funcționează | ✅ |
 | 20-22 Nov 2026 | 🏕️ Teambuilding Rotary — nu am participat | ✅ |
