@@ -10,6 +10,7 @@
 | 16 Apr 2026 | Actualizare cod CAEN la Rev3 - confirmare primită ONRC | ✅ |
 | 30 Aug 2026 | Factura ZAR August — încasată integral (Revolut $4.000 ✅ + Wallet $7.600 ✅) | ✅ |
 | 30 Sep 2026 | Factura ZAR Septembrie — încasată integral (Revolut $4.000 ✅ + Wallet $7.600 ✅) | ✅ |
+| 🔴 **Vin 4 Dec 2026** | 📂 **Acte contabile Noiembrie → Drive CEDEXPERT** + răspuns scurt pe mailul „[ DEVOPS BOX ] Contabilitate Noiembrie 2026” (extras Revolut, F0060, factură Edenred, acte Londra deja trimise 23 Nov) | ⏳ |
 | 24 Nov 2026 | Factura ZAR Octombrie — **finance a ratat plata**, confirmat 24 Nov; plătesc acum Oct + Nov împreună | ⏳ |
 | 3 Dec 2026 | Factura ZAR Noiembrie — **mărirea e retroactivă de la 1 Nov** → finance cere factura refăcută: F0060 $4.000 (SmartBill, neschimbat) + **Z 0004 refăcut la $10.583** (sheet actualizat 3 Dec) = **$14.583**. → export PDF Z 0004 + trimite la finance; plata vine după | ⏳ |
 | 24 Nov 2026 | 🎉 **Mărire ZAR de la 1 **Nov** 2026 (corectat 3 Dec; emailul inițial zicea 1 Dec)**: $14.583/lună ($175K/an), opțiuni +17.990 → total 87.939 @ $0,37 (vesting 48 luni, cliff 12), token grant 50% din pro-rata (36 luni, cliff 12). **Facturile din Nov și Dec = $14.583.** Split **decis 24 Nov**: $4.000 SmartBill (neschimbat) + **$10.583 wallet** (Z 0005) | ✅ |
