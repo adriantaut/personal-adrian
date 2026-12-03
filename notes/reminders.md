@@ -16,6 +16,7 @@
 | 24 Nov 2026 | 🎉 **Mărire ZAR de la 1 **Nov** 2026 (corectat 3 Dec; emailul inițial zicea 1 Dec)**: $14.583/lună ($175K/an), opțiuni +17.990 → total 87.939 @ $0,37 (vesting 48 luni, cliff 12), token grant 50% din pro-rata (36 luni, cliff 12). **Facturile din Nov și Dec = $14.583.** Split **decis 24 Nov**: $4.000 SmartBill (neschimbat) + **$10.583 wallet** (Z 0005) | ✅ |
 | **25 ale fiecărei luni** | **Factura ZAR** (total **$14.583** din Nov 2026; înainte $11.600): (1) oficială **$4.000** în SmartBill (Revolut, în CA); (2) neoficială **$10.583** (înainte $7.600) în [sheet](https://docs.google.com/spreadsheets/d/12diQb4tKPk-1W90Kz_2FfWg_fiy0RYGrJlrt1R2K8oU/edit) tab **`Factura`** — bump seria în F18 (Z 0002 → Z 0003…) + data în F19 | 🔁 |
 | **Lunar (înainte de stat)** | 🔁 **Raport zile lucrate → CEDEXPERT** + **Comandă Edenred** | 🔁 |
+| **Lunar (~4-5 ale lunii, la mailul „Contabilitate <Luna>”)** | 🔁 **Acte contabile → Drive CEDEXPERT** + reply: (1) facturi emise + primite (2) foaie de parcurs (3) extrase RON, USD, USD_deposit. Checklist: `srl/acte-contabile-lunare.md` | 🔁 |
 | 26 Oct 2026 | Pontaj Oct (22 zile) → CEDEXPERT + Comandă Edenred (990 RON) | ✅ |
 | 24 Nov 2026 | Pontaj Nov (16 zile) → CEDEXPERT + Comandă Edenred (720 RON, proformă plătită) | ✅ |
 | 24 Sep 2026 | Pontaj Sep (22 zile) → CEDEXPERT + Comandă Edenred (990 RON) | ✅ |
