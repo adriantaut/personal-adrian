@@ -11,9 +11,9 @@
 | 30 Aug 2026 | Factura ZAR August — încasată integral (Revolut $4.000 ✅ + Wallet $7.600 ✅) | ✅ |
 | 30 Sep 2026 | Factura ZAR Septembrie — încasată integral (Revolut $4.000 ✅ + Wallet $7.600 ✅) | ✅ |
 | 24 Nov 2026 | Factura ZAR Octombrie — **finance a ratat plata**, confirmat 24 Nov; plătesc acum Oct + Nov împreună | ⏳ |
-| 24 Nov 2026 | Factura ZAR Noiembrie — trimise la finance@zarpay.app (F0060 $4.000 = 19.501,20 lei + Z 0004 $7.600). **Aștept încasarea** | ⏳ |
-| 24 Nov 2026 | 🎉 **Mărire ZAR de la 1 Dec 2026**: $14.583/lună ($175K/an), opțiuni +17.990 → total 87.939 @ $0,37 (vesting 48 luni, cliff 12), token grant 50% din pro-rata (36 luni, cliff 12). **Factura din Dec = $14.583.** Split **decis 24 Nov**: $4.000 SmartBill (neschimbat) + **$10.583 wallet** (Z 0005) | ✅ |
-| **25 ale fiecărei luni** | **Factura ZAR** (total **$14.583** din Dec 2026; înainte $11.600): (1) oficială **$4.000** în SmartBill (Revolut, în CA); (2) neoficială **$10.583** (înainte $7.600) în [sheet](https://docs.google.com/spreadsheets/d/12diQb4tKPk-1W90Kz_2FfWg_fiy0RYGrJlrt1R2K8oU/edit) tab **`Factura`** — bump seria în F18 (Z 0002 → Z 0003…) + data în F19 | 🔁 |
+| 3 Dec 2026 | Factura ZAR Noiembrie — **mărirea e retroactivă de la 1 Nov** → finance cere factura refăcută: F0060 $4.000 (SmartBill, neschimbat) + **Z 0004 refăcut la $10.583** (sheet actualizat 3 Dec) = **$14.583**. → export PDF Z 0004 + trimite la finance; plata vine după | ⏳ |
+| 24 Nov 2026 | 🎉 **Mărire ZAR de la 1 **Nov** 2026 (corectat 3 Dec; emailul inițial zicea 1 Dec)**: $14.583/lună ($175K/an), opțiuni +17.990 → total 87.939 @ $0,37 (vesting 48 luni, cliff 12), token grant 50% din pro-rata (36 luni, cliff 12). **Facturile din Nov și Dec = $14.583.** Split **decis 24 Nov**: $4.000 SmartBill (neschimbat) + **$10.583 wallet** (Z 0005) | ✅ |
+| **25 ale fiecărei luni** | **Factura ZAR** (total **$14.583** din Nov 2026; înainte $11.600): (1) oficială **$4.000** în SmartBill (Revolut, în CA); (2) neoficială **$10.583** (înainte $7.600) în [sheet](https://docs.google.com/spreadsheets/d/12diQb4tKPk-1W90Kz_2FfWg_fiy0RYGrJlrt1R2K8oU/edit) tab **`Factura`** — bump seria în F18 (Z 0002 → Z 0003…) + data în F19 | 🔁 |
 | **Lunar (înainte de stat)** | 🔁 **Raport zile lucrate → CEDEXPERT** + **Comandă Edenred** | 🔁 |
 | 26 Oct 2026 | Pontaj Oct (22 zile) → CEDEXPERT + Comandă Edenred (990 RON) | ✅ |
 | 24 Nov 2026 | Pontaj Nov (16 zile) → CEDEXPERT + Comandă Edenred (720 RON, proformă plătită) | ✅ |
