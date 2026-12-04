@@ -11,8 +11,8 @@
 | 30 Aug 2026 | Factura ZAR August — încasată integral (Revolut $4.000 ✅ + Wallet $7.600 ✅) | ✅ |
 | 30 Sep 2026 | Factura ZAR Septembrie — încasată integral (Revolut $4.000 ✅ + Wallet $7.600 ✅) | ✅ |
 | 3 Dec 2026 | 📂 Acte contabile Noiembrie → Drive CEDEXPERT + răspuns pe mail | ✅ |
-| 24 Nov 2026 | Factura ZAR Octombrie — **finance a ratat plata**, confirmat 24 Nov; plătesc acum Oct + Nov împreună | ⏳ |
-| 3 Dec 2026 | Factura ZAR Noiembrie — **mărirea e retroactivă de la 1 Nov** → finance cere factura refăcută: F0060 $4.000 (SmartBill, neschimbat) + **Z 0004 refăcut la $10.583** (sheet actualizat 3 Dec) = **$14.583**. → export PDF Z 0004 + trimite la finance; plata vine după | ⏳ |
+| 24 Nov 2026 | Factura ZAR Octombrie — finance a ratat plata; **încasată 4 Dec** (împreună cu Nov) | ✅ |
+| 3 Dec 2026 | Factura ZAR Noiembrie — retroactivă de la 1 Nov: F0060 $4.000 + Z 0004 $10.583 = $14.583 — **încasată 4 Dec** | ✅ |
 | 24 Nov 2026 | 🎉 **Mărire ZAR de la 1 **Nov** 2026 (corectat 3 Dec; emailul inițial zicea 1 Dec)**: $14.583/lună ($175K/an), opțiuni +17.990 → total 87.939 @ $0,37 (vesting 48 luni, cliff 12), token grant 50% din pro-rata (36 luni, cliff 12). **Facturile din Nov și Dec = $14.583.** Split **decis 24 Nov**: $4.000 SmartBill (neschimbat) + **$10.583 wallet** (Z 0005) | ✅ |
 | **25 ale fiecărei luni** | **Factura ZAR** (total **$14.583** din Nov 2026; înainte $11.600): (1) oficială **$4.000** în SmartBill (Revolut, în CA); (2) neoficială **$10.583** (înainte $7.600) în [sheet](https://docs.google.com/spreadsheets/d/12diQb4tKPk-1W90Kz_2FfWg_fiy0RYGrJlrt1R2K8oU/edit) tab **`Factura`** — bump seria în F18 (Z 0002 → Z 0003…) + data în F19 | 🔁 |
 | **Lunar (înainte de stat)** | 🔁 **Raport zile lucrate → CEDEXPERT** + **Comandă Edenred** | 🔁 |
@@ -115,6 +115,7 @@
 | 23 Nov 2026 | ✈️ Londra: dosar trimis la CEDEXPERT | ✅ |
 | 18 Aug 2026 | 🎟️ Bilet Solana Breakpoint — primit gratis de la ZAR | ✅ |
 | 9 Nov 2026 | 💷 Diurnă Londra **plătită**: 510 EUR (6 × 85) @ 5,34 = **2.723,40 lei** | ✅ |
+| 4 Dec 2026 | CEDEXPERT HR a întrebat de diurna Londra → Adrian a răspuns 4 Dec | ✅ |
 
 ---
 
